@@ -303,12 +303,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0100-same-tree) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Amitdubey97/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Amitdubey97/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0100-same-tree) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Amitdubey97/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Amitdubey97/leetcode-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0856-score-of-parentheses](https://github.com/Amitdubey97/leetcode-solutions/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Amitdubey97/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Amitdubey97/leetcode-solutions/tree/master/1096-brace-expansion-ii) |
